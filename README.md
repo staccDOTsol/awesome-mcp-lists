@@ -1,3 +1,9 @@
+<a href="https://fullstacc.fun"><img src="https://fullstacc.fun/hero.svg" alt="FullStacc Radio — Night Shift 24/7. Listen live." width="100%"></a>
+
+▶ **[Listen live — FullStacc Radio 24/7](https://fullstacc.fun)** · [Embed the player](https://fullstacc.fun/embed) · [Stream URL](https://fullstacc.fun/stream)
+
+---
+
 # Awesome MCP Lists [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A curated, community-driven list of **containerised MCP servers, clients, and toolkits** - the building blocks that connect AI assistants to the tools, data, and services you already use.
